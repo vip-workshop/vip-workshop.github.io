@@ -10,7 +10,7 @@ The Violence, Instability, and Peace (VIP) Workshop is a virtual forum for schol
 
   Discussant: [Isabel Laterzo-Tingley](https://lbj.utexas.edu/isabel-laterzo-tingley)
 
-- [Leo Bauer](https://leo-bauer.com/) (Bilkent University), "Rebel-Civilian Social Ties and Their Effects on Violence Against Civilians in Civil War"
+- [Leo Bauer](https://leo-bauer.com/) (Bilkent University), ["Rebel-Civilian Social Ties and Their Effects on Violence Against Civilians in Civil War"](https://drive.google.com/file/d/1tziCFifORdL4jQe86LrlUB24NAKbpn0N/view?usp=sharing)
 
   Discussant: [Mark Berlin](https://www.markberlin2.com/)
   
