@@ -4,7 +4,7 @@ The Violence, Instability, and Peace (VIP) Workshop is a virtual forum for schol
 
 # Fall 2026 Workshop Lineup
 
-### December 2nd, 2026 8am PST/11am EST/4pm GMT Click [here](https://sandiego.zoom.us/j/92514637085) for Zoom link
+### December 2nd, 2026 8am PST/11am EST/4pm GMT Click [here](https://umd.zoom.us/meetings/91343064447/invitations?signature=tP2cGZUKevDAwOsVYIjZzV-mUQksVFwIKjZz4cD9ly8) for Zoom link
 
 - [Ana Isabel Lopez Garcia](https://www.maastrichtuniversity.nl/ai-lopez-garcia) (Maastricht University), ["Contested Public Good Provision Evidence from a survey experiment in Mexico"](https://drive.google.com/file/d/1NAWx6S0Taxe2DNctqa9Z3MZXhv249eFq/view?usp=sharing)
 
